@@ -1,0 +1,81 @@
+body{
+    background-color:rgb(232, 252, 252);padding:20px;
+}
+h1{
+    text-align: center;font-size: 40px;transition: all 0.5s ease;
+}p{
+    text-align: center;font-size: 25px;
+}
+h1:hover{
+    text-decoration: underline;transform:scale(1.5);
+}
+nav{
+    text-align: center;
+}
+nav a{padding:3px;font-weight: bold;
+    border-radius: 10px;text-decoration: none;margin-left: 20px;color:blueviolet
+}
+nav a:hover{
+    background-color: blueviolet;color:white
+}
+section{
+    background-color: white;width: 800px;
+    margin:30px auto;border-radius: 10px;
+    padding:30px;box-shadow: 0 5px 13px black;
+}
+hr{
+    margin: 30px auto;width: 800px;border: 2px solid blue;
+}
+figure{ 
+    text-align: center;
+}
+figure img{
+    border-radius: 50%;border: 3px solid #c7fafc;
+}
+img:hover{
+    box-shadow: 0 10px 15px;
+}
+figcaption{
+    font-size: 25px;
+}
+section ul{
+    text-align: center;
+}
+section h2{
+    border-bottom: 2px blue solid;
+}
+article{
+    background-color: #c7fafc;padding:20px;border-left: 4px blue solid;border-radius: 10px;
+    transition: all 0.5s ease;
+}
+h3{
+    font-size: 35px;
+}
+summary{
+    font-size: 30px;
+}
+ul li{
+    background-color:#c7fafc;margin-bottom: 10px;padding:10px;font-size: 25px;text-align: left;
+}
+ul{
+  list-style-type: none;
+}
+form{
+    text-align: center;
+}
+input,textarea{
+    width: 100%;margin:9px;
+}
+button{
+    background-color: rgb(158, 219, 200) ;color:white;padding:10px;margin-left: 25px;
+    border-radius: 6px;
+}
+a{
+    text-decoration: none;
+}
+button:hover{
+    background-color:  rgb(254, 206, 214);
+}
+article:hover{
+    transform:translateY(20px) ;
+}
